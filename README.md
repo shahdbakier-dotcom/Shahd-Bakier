@@ -29,15 +29,6 @@ Continuously improving my skills in modern frontend technologies through hands-o
 
 ---
 
-### 📌 Featured Projects
-
-- **Responsive Portfolio Website** – React & Tailwind CSS  
-- **E-Commerce Frontend** – Product listing, cart UI, responsive layout  
-- **Mini JavaScript Apps** – To-do list, calculator, DOM projects  
-
-👉 Check my repositories to see more projects.
-
----
 
 ### 🤝 Connect with Me
 
